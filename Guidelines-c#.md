@@ -10,7 +10,7 @@ Consequentemente aumentando o nível de compreensão, acelerando a manutenção,
 
 ### 2. Nomenclatura de Objetos
 
-    [2.1. Resumo (PascalCase, CamelCase, *Notação Húngara, *Screaming Caps, *Underscore e Hífen)](Nomenclatura---Resumo)
+    [2.1. Resumo (PascalCase, CamelCase, *Notação Húngara, *Screaming Caps, *Underscore e Hífen)](wiki/Nomenclatura---Resumo)
     2.2. Namespaces
     2.3. Interfaces
     2.4.0. Classes
