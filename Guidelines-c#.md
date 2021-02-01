@@ -16,7 +16,7 @@ Conteúdo
 > 4. Classes
 > > * [Abstract Classes](https://github.com/rodolforichter/Guidelines/wiki/AbstractClasses)
 > > * [Tipos de classes especiais](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaDeTiposDeClasses)
-> > * Instâncias de Classes
+> > * [Instâncias de Classes](https://github.com/rodolforichter/Guidelines/wiki/InstanceClassName)
 > 5. Structs;
 > 6. Métodos;
 > 7. Delegates;
