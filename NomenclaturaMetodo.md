@@ -29,51 +29,44 @@ Adicione o Async como sufixo do método.
 
 > public Task<BankDto> GetBankAsync(...){ }
 
+***
 
-Obtém uma lista de Itens
+## Para obter uma lista de Itens
 
 Todos os itens.
-Padrão: GetAll
+**Padrão**: GetAll
 
-public IEnumerable<BankDto> GetAll(){ }
+> public IEnumerable<BankDto> GetAll(){ }
 
-public <Task<IEnumerable<BankDto>> GetAllAsync(){ }
-
-
-
-Lista de Itens por um Filtro
-Padrão: GetBy[Property]
-
-public IEnumerable<BankDto> GetByUf(){}
-
-public Task<IEnumerable<BankDto>> GetByUfAsync(){ }
+> public <Task<IEnumerable<BankDto>> GetAllAsync(){ }
 
 
+## Lista de Itens por um Filtro
+**Padrão**: GetBy[Property]
 
-Carregam um único objeto pela PK Id
-Padrão: Load
+> public IEnumerable<BankDto> GetByUf(){}
 
-public BankDto Load(int id){ }
-
-
-Procuram por um único objeto utilizando um critério
-Padrão: FindBy[Property]
+> public Task<IEnumerable<BankDto>> GetByUfAsync(){ }
 
 
+## Carregam um único objeto pela PK Id
+**Padrão**: Load
 
-public BankDto FindByName(string name){ }
-
-
-Efetuam uma validação
-Padrão: Is[VerifiedCondition], Has[VerifiedCondition]
-
-public IsUniqueCpf(string cpf){ }
+> public BankDto Load(int id){ }
 
 
+## Procuram por um único objeto utilizando um critério
+> Padrão: FindBy[Property]
+> public BankDto FindByName(string name){ }
 
-Efetuam uma validação com Exception
-Padrão: Check[VerifiedCondition]
 
-public CheckUniqueCpf(string cpf){ }
+## Efetuam uma validação
+**Padrão**: Is[VerifiedCondition], Has[VerifiedCondition], Checked[VerifiedCondition]
 
-Obs: Utilização altamente não recomendada, apenas em casos muito especiais.
+> public IsUniqueCpf(string cpf){ }
+
+
+## Efetuam uma validação com Exception
+**Padrão**: Check[VerifiedCondition]
+
+> public CheckUniqueCpf(string cpf){ } -->  **Obs**: Não recomendada, apenas em casos muito especiais.
