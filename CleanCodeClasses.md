@@ -15,10 +15,11 @@ O elementos que sofrem mais visitação dentro de uma classe são os Métodos, P
 
 Agrupamento pelos verbs em um Controller.
 
-1. Gets;
-2. Posts;
-3. Puts;
-4. Deletes;
+1. GET;
+2. POST;
+3. PUT;
+4. PATCH;
+5. DELETE;
 
 2. Sobrecarregamento de Construtores e Métodos
 Ordene os Construtores e Métodos sobrecarregados pela quantidade de parâmetros/Argumentos (Arity), do menor para o maior.
