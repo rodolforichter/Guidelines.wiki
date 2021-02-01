@@ -1,33 +1,33 @@
 # Nomenclatura de Métodos
 
-Utilização de Pascal Case.
+**Utilização de Pascal Case.**
 
-Para nomear métodos pense no contexto do método e escolha um nome que seja um verbo no infinitivo.
+Para nomear métodos pense no contexto do método e escolha um nome que reflita uma ação, um verbo no infinitivo.
 
 Imagine que o método abaixo já está no contexto de uma classe chamada BankRepository, bastaria utilizar o verbo no infinitivo.
 
-Exemplo
+**Exemplo**
 
-public void Add(...){ }
+> public void Add(...){ }
 
 Em algumas circunstâncias, quando o método não está sendo utilizado dentro de um contexto bem definido, pode ser importante adicionar uma informação extra para deixar claro que estamos adicionando um banco, mas na maioria das vezes a combinação do nome da instância com o nome do método já resolveria.
 
-Exemplo
+**Exemplo**
 
-public void AddBank(...){ }
+> public void Add**Bank**(...){ } --> Nesse contexto "solto" é importante ter mais informação;
 
-_bankRepository.Add(...){ }
+> _bankRepository.Add(...){ } --> Aqui está em um contexto que descarta a necessidade de adicionar Bank no nome do método;
 
 
-Assíncronos
+## Assíncronos
 
-Padrão: [Verbo]Async
+**Padrão**: [Verbo]Async
 
 Adicione o Async como sufixo do método.
 
-public void AddAsync(...){ }
+> public void AddAsync(...){ }
 
-public TaskAddAsync(...){ }
+> public Task<BankDto> GetBankAsync(...){ }
 
 
 Obtém uma lista de Itens
