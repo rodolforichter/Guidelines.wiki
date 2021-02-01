@@ -19,7 +19,7 @@
 
 > }
 
-## Práticas ruins
+## Práticas ruins **(Não faça!)**
 
 É melhor colocar o tipo primeiro, isso é mais intuitivo na hora que procuramos a instância pelo intellisense;
 > <strike>var repositoryCar</strike>
