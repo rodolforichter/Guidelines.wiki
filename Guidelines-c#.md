@@ -14,7 +14,7 @@ Conteúdo
 > 2. Namespaces
 > 3. Interfaces
 > 4. Classes
-> > * Abstract Classes
+> > * [Abstract Classes](https://github.com/rodolforichter/Guidelines/wiki/AbstractClasses)
 > > * Criando Classes
 > > * Instâncias de Classes
 > 5. Structs;
