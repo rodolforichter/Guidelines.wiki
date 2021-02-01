@@ -19,4 +19,13 @@
 
 > }
 
+## Práticas ruins
 
+É melhor colocar o tipo primeiro, isso é mais intuitivo na hora que procuramos a instância pelo intellisense;
+> <strike>var repositoryCar</strike>
+
+Evite esse tipo de coisa.
+> <strike>var xptoRepository</strike>
+
+Dois idiomas diferentes na nomenclatura
+> <strike>var timeMinutos</strike>
