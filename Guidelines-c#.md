@@ -48,7 +48,8 @@ Conteúdo
 7. Péssimas Práticas
   7.1. Exceptions para controlar fluxo
 
-
+Informações adicionais
+[Http Verbs](https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Methods)
 
 
 
