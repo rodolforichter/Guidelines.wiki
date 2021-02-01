@@ -42,7 +42,7 @@ _[ObjectName][ClassType]_
 
 ***
 
-**Handler **(CommandHandler)
+**Handler**(CommandHandler)
 > **Padrão**: [Action][ObjectName]Handler | **Exemplo**:  AddBankCommandHandler
 
 
