@@ -13,17 +13,17 @@ Conteúdo
 > 1. [Resumo (PascalCase, CamelCase, *Notação Húngara, *Screaming Caps, *Underscore e Hífen)](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaResumo)
 > 2. Namespaces
 > 3. Interfaces
-  2.4.0. Classes
-      2.4.1. Abstract Classes
-      2.4.2. Criando Classes
-      2.4.3. Instâncias de Classes
-  2.7. Structs;
-  2.8. Métodos;
-  2.9. Delegates;
-  2.10. Variáveis de Classe (Membros de Classe);
-  2.11. Variáveis Locais;
-  2.12. Atributos;
-  2.13. Enumeradores
+> 4. Classes
+> > * Abstract Classes
+> > * Criando Classes
+> > * Instâncias de Classes
+> 5. Structs;
+> 6. Métodos;
+> 7. Delegates;
+> 8. Variáveis de Classe (Membros de Classe);
+> 9. Variáveis Locais;
+> 10. Atributos;
+> 11. Enumeradores
 
 3. Código Limpo
 
