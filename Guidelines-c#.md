@@ -24,6 +24,7 @@ Conteúdo
 > 9. Variáveis Locais;
 > 10. Atributos;
 > 11. Enumeradores
+> 12. Repositórios Git Azure
 
 3. Código Limpo
 
