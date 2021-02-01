@@ -18,7 +18,7 @@ Conteúdo
 > > * [Tipos de classes especiais](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaDeTiposDeClasses)
 > > * [Instâncias de Classes](https://github.com/rodolforichter/Guidelines/wiki/InstanceClassName)
 > 5. Structs;
-> 6. Métodos;
+> 6. [Métodos](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaMetodo)
 > 7. Delegates;
 > 8. Variáveis de Classe (Membros de Classe);
 > 9. Variáveis Locais;
