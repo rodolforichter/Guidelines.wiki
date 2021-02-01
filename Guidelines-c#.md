@@ -12,7 +12,7 @@ Conteúdo
 2. Nomenclatura de Objetos
 > 1. [Resumo (PascalCase, CamelCase, *Notação Húngara, *Screaming Caps, *Underscore e Hífen)](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaResumo)
 > 2. Namespaces
-> 3. Interfaces
+> 3. [Interfaces](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaInterfaces)
 > 4. Classes
 > > * [Abstract Classes](https://github.com/rodolforichter/Guidelines/wiki/AbstractClasses)
 > > * [Tipos de classes especiais](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaDeTiposDeClasses)
