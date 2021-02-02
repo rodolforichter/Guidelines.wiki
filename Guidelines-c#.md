@@ -45,7 +45,13 @@ Conteúdo
 4. Encapsulamento
 
 
-4. SOLID 
+4. [SOLID](https://github.com/rodolforichter/Guidelines/wiki/SOLID)
+> * SRP;
+> * OCP;
+> * Liskov;
+> * IS;
+> * DIP.
+
 5. GRASP
 6. Version  Control
 
