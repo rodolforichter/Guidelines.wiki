@@ -26,4 +26,6 @@ Uma classe deve ter apenas uma razão para mudar;
 "Software entities (classes, modules, functions, and so on) should be open for extension but closed for modification."
 -Bertrand Meyer
 
+Isso significa que quando criamos uma classe devemos ter em mente que seus comportamentos public/protected permitam alteração pelo "lado de fora" sem alterar o código original, (evitar a alteração do próprio método da classe), ou seja, minimizar a necessidade de revisitação e alteração de métodos internos de uma classe base.
+
 
