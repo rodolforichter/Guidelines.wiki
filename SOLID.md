@@ -23,7 +23,7 @@ Uma classe deve ter apenas uma razão para mudar;
 
 ## Princípio do Aberto/Fechado / OCP
 
-"Software entities(classes, modules, functions, and so on) should be open for extension but closed for modification."
+"Software entities (classes, modules, functions, and so on) should be open for extension but closed for modification."
 -Bertrand Meyer
 
 
