@@ -53,9 +53,32 @@ Sugiro ler mais sobre isso na internet.
 _"Many client-specific interfaces are better than one general-purpose interface."_
 -Robert C. Martin
 
-O princípio estabelece que é melhor depender de várias interfaces pequenas do que de uma mais abrangente, sendo que, o propósito de uma interface deve ser único e pequeno. Quando temos interfaces grandes, na maioria das vezes elas determinam responsabilidades muito extensas.
+O princípio estabelece que é melhor depender de várias interfaces pequenas e coesas do que de uma mais abrangente e menos coesa, sendo que, o propósito de uma interface deve ser único, coeso e pequeno. Quando temos interfaces grandes, na maioria das vezes elas determinam responsabilidades muito extensas.
 
 # Argumentos
 > * Não força classes a implementar funções das quais elas realmente não precisam;
+>   * Caso a classe precisar de mais funcionalidade ela pode implementar múltiplas interfaces.
 > * Ajuda a estabelecer contratos mais comprometidos com o princípio SRP.
+
+
+***
+
+## Princípio da Inversão de Dependência / DIP
+
+_"One should "depend upon abstractions, [not] concretions."
+-Robert C. Martin
+
+O princípio estabelece que devemos depender de abstrações e não de classes concretas. Isso quer dizer que devemos depender de interfaces e não de classes concretas e existem muitos benefícios em atender esse princípio.
+Utilizando esse princípio conseguimos injetar as dependências, o que também facilita os testes unitários.
+
+É importante informar que esse princípio também se aplica a objetos .NET e não apenas custom objects, o correto é utilizar IList e não List, ou mesmo IEnumerable, tudo depende das suas necessidades.
+
+Quando aplicamos o DIP devemos lembrar do ISP, pois uma classe concreta na maioria das vezes implementa várias interfaces, então, devemos escolher a abstração que atende as nossas necessidades mais restrita possível àquela tarefa.
+
+# Argumentos
+
+* > Quando dependemos de interfaces podemos criar novas implementações sempre que for necessário atender modificações;
+* > Podemos testar novas implementações mais eficazes;
+* > Podemos testar mais facilmente;
+* > Atendemos melhor o SRP e ISP.
 
