@@ -49,7 +49,7 @@ Conteúdo
 > * SRP;
 > * OCP;
 > * LSP;
-> * IS;
+> * ISP;
 > * DIP.
 
 5. GRASP
