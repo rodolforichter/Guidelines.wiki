@@ -28,15 +28,19 @@ Conteúdo
 
 3. Código Limpo
 
-    3.1. Ordenação de Elementos dentro de uma classe
-    3.2. Sobrecarregamento de métodos e construtores
-    3.3. Utilização de Regions (#region)
-    3.4. Utilização de comentários
-    3.5. Princípio DRY(Dont't Repeat Yourself)
-    3.6. Uso de Constants;
-    3.7. Método: Quantidade máxima de linhas;
-    3.8. Método: Quantidade máxima de parâmetros;
-    3.9. Princípio KISS (Keep it simple stupid)
+> 1.[Ordenação de Elementos dentro de uma classe](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
+
+> 2.[Sobrecarregamento de métodos e construtores](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
+
+> 3.[Utilização de Regions (#region)](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
+
+> 4.[Utilização de comentários](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
+
+> 5.Princípio DRY(Dont't Repeat Yourself)
+> 6.Uso de Constants;
+> 7.Método: Quantidade máxima de linhas;
+> 8.Método: Quantidade máxima de parâmetros;
+> 9.Princípio KISS (Keep it simple stupid)
 
 4. Encapsulamento
 
