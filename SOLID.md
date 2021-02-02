@@ -35,3 +35,27 @@ Existem várias formas de se resolver uma violação do OCP, depende muito do co
 
 # Argumentos
 Quando o OCP é violado muito provavelmente a aplicação entrará num ciclo de "Corrige um problema, causa um novo..."
+
+
+***
+
+## Princípio da Substituição de Liskov (LSP)
+
+O princípio estabelece que um objeto do tipo T deve ser substituível pelo tipo S, onde o tipo S é um subtipo de T.
+Uma violação mais comum do LSP seria a checagem, a partir da classe base, de seus subtipos, se for necessário fazer isso é melhor não existir essa herança.
+Sugiro ler mais sobre isso na internet.
+
+
+***
+
+## Princípio da Segregação de Interface / ISP
+
+_"Many client-specific interfaces are better than one general-purpose interface."_
+-Robert C. Martin
+
+O princípio estabelece que é melhor depender de várias interfaces pequenas do que de uma mais abrangente, sendo que, o propósito de uma interface deve ser único e pequeno. Quando temos interfaces grandes, na maioria das vezes elas determinam responsabilidades muito extensas.
+
+# Argumentos
+> * Não força classes a implementar funções das quais elas realmente não precisam;
+> * Ajuda a estabelecer contratos mais comprometidos com o princípio SRP.
+
