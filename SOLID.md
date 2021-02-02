@@ -11,12 +11,12 @@ Uma classe deve ter apenas uma razão para mudar;
 -Robert C. Martin
 
 # Argumentos
-* Torna a classe mais reusável e consequentemente o sistema mais flexível;
-* Facilita a manutenção, pois tendo apenas uma responsabilidade é possível atacar cada questão isoladamente, de forma mais simples;
-* A quebra de apenas uma responsabilidade afeta menos a aplicação, essa quebra isolada é mais simples de tratar;
-  * Mais fácil de debugar a funcionalidade.
-* Maior legibilidade e compreensão da classe;
-* Torna possível ser mais assertivo nos testes unitários.
+> * Torna a classe mais reusável e consequentemente o sistema mais flexível;
+> * Facilita a manutenção, pois tendo apenas uma responsabilidade é possível atacar cada questão isoladamente, de forma mais simples;
+> * A quebra de apenas uma responsabilidade afeta menos a aplicação, essa quebra isolada é mais simples de tratar;
+>   * Mais fácil de debugar a funcionalidade.
+> * Maior legibilidade e compreensão da classe;
+> * Torna possível ser mais assertivo nos testes unitários.
 
 
 ***
@@ -28,4 +28,10 @@ Uma classe deve ter apenas uma razão para mudar;
 
 Isso significa que quando criamos uma classe devemos ter em mente que seus comportamentos public/protected permitam alteração pelo "lado de fora" sem alterar o código original, (evitar a alteração do próprio método da classe), ou seja, minimizar a necessidade de revisitação e alteração de métodos internos de uma classe base.
 
+Existem várias formas de se resolver uma violação do OCP, depende muito do contexto, que pode ser:
+> * Injeção de dependência;
+> * Utilização de Extension Methods;
+> * Utilização de virtual methods, abstract methods.
 
+# Argumentos
+Quando o OCP é violado muito provavelmente a aplicação entrará num ciclo de "Corrige um problema, causa um novo..."
