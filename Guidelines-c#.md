@@ -48,7 +48,7 @@ Conteúdo
 4. [SOLID](https://github.com/rodolforichter/Guidelines/wiki/SOLID)
 > * SRP;
 > * OCP;
-> * Liskov;
+> * LSP;
 > * IS;
 > * DIP.
 
