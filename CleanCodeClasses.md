@@ -21,30 +21,31 @@ Agrupamento pelos verbs em um Controller.
 4. PATCH;
 5. DELETE;
 
-2. Sobrecarregamento de Construtores e Métodos
+## Sobrecarregamento de Construtores e Métodos
 Ordene os Construtores e Métodos sobrecarregados pela quantidade de parâmetros/Argumentos (Arity), do menor para o maior.
 
-Exemplo:
+**Exemplo**:
 
-public FeeRepository(){ }
-public FeeRepository(object a){ }
-public FeeRepository(object a, object b){ }
-public int Sum(int a){ }
-public int Sum(int a, int b){ }
-public int Sum(int a, int b, int c){ }
+> public FeeRepository(){ }
+> public FeeRepository(object a){ }
+> public FeeRepository(object a, object b){ }
+> public int Sum(int a){ }
+> public int Sum(int a, int b){ }
+> public int Sum(int a, int b, int c){ }
 
-3. Utilização de Regions (#region)
-Agrupe elementos por Tipo e/ou Significado
+## Utilização de Regions (#region)
+
+### Agrupe elementos por Tipo e/ou Significado.
 
 Faz sentido agrupar itens por tipo, por exemplo todos os Gets de um Controller Web.API, ou por significado, todos os elementos que participam de uma tarefa comum - algumas vezes isso é útil para identificar elementos que talvez não pertençam a essa classe.
 
-Utilize com sabedoria
+### Utilize com sabedoria
 Em classes pequenas na maioria das vezes a utilização de regions irá atrapalhar mais do que ajudar, já se a classe for muito grande pode ser útil. Uma boa medida seria a de utilizar regions que abriguem mais de 5 elementos ou 50 linhas de código.
 
-4. Comentários
+## Comentários
 Prefira a utilização de /**/ para comentar um trecho grande de código e // para unidades pequenas de código.
 
-## Evitar comentários óbvios
+### Evitar comentários óbvios
 
 > //A variável value recebe um inteiro.
 > int value = GetValue();
@@ -73,6 +74,7 @@ No exemplo abaixo o comentário só é necessário porque o nome do método não
 > public decimal GetCalculatedFee(int x, int y){ } --> Os argumentos não ajudam em nada a dar significado ao método, ainda pode ser melhor.
 
 
-> 👍internal class FeeCalculation{
+> 👍
+> internal class FeeCalculation{
 >    public decimal GetValue(decimal total, int installment){ } --> Nomeando melhor os argumentos temos uma compreensão imediata e o nome do método não é redundante, no contexto em que se encontra é óbvio o que faz e não há necessidade de comentário.
 > }
