@@ -29,13 +29,9 @@ Conteúdo
 3. Código Limpo
 
 > 1. [Ordenação de Elementos dentro de uma classe](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
-
 > 2. [Sobrecarregamento de métodos e construtores](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
-
 > 3. [Utilização de Regions (#region)](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
-
 > 4. [Utilização de comentários](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
-
 > 5. Princípio DRY(Dont't Repeat Yourself)
 > 6. Uso de Constants;
 > 7. Método: Quantidade máxima de linhas;
