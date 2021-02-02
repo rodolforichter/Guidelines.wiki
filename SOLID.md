@@ -2,7 +2,7 @@ Princípios Básicos de Arquitetura
 
 ## Objetivo
 
-Informar a necessidade de se estudar/praticar SOLID, possui essa base é mais importante que saber qualquer tecnologia. Aqui coloco apenas algumas descrições bem resumidas, mas qualquer programador tem como obrigação saber isso.
+Informar a necessidade de se estudar/praticar SOLID; possuir essa base é mais importante que saber qualquer tecnologia. Aqui coloco apenas algumas descrições bem resumidas, interessante ler mais sobre o assunto caso seja novidade ou não esteja claro.
 
 ## Princípio da Responsabilidade única / SRP
 Uma classe deve ter apenas uma razão para mudar;
