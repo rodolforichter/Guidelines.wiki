@@ -12,6 +12,7 @@ Uma classe deve ter apenas uma razão para mudar;
 
 # Argumentos
 > * Torna a classe mais reusável e consequentemente o sistema mais flexível;
+>   * Uma God Class não pode ser reaproveitada, pois não se encaixa em nenhum contexto devido as múltiplas responsabilidades.
 > * Facilita a manutenção, pois tendo apenas uma responsabilidade é possível atacar cada questão isoladamente, de forma mais simples;
 > * A quebra de apenas uma responsabilidade afeta menos a aplicação, essa quebra isolada é mais simples de tratar;
 >   * Mais fácil de debugar a funcionalidade.
