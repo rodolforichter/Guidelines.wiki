@@ -50,7 +50,8 @@ Conteúdo
 > * ISP;
 > * DIP.
 
-5. GRASP
+6. [GRASP](https://github.com/rodolforichter/Guidelines/wiki/Grasp)
+
 6. Version  Control
 
 7. Péssimas Práticas
