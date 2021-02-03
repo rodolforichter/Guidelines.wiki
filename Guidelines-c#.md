@@ -37,6 +37,7 @@ Conteúdo
 > 7. Método: Quantidade máxima de linhas;
 > 8. Método: Quantidade máxima de parâmetros;
 > 9. Princípio KISS (Keep it simple stupid)
+> 10. Code Smells.
 
 4. Encapsulamento
 
