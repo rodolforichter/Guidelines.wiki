@@ -32,7 +32,7 @@ Conteúdo
 > 2. [Sobrecarregamento de métodos e construtores](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
 > 3. [Utilização de Regions (#region)](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
 > 4. [Utilização de comentários](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
-> 5. Princípio DRY(Dont't Repeat Yourself)
+> 5. [Princípio DRY](https://github.com/rodolforichter/Guidelines/wiki/DRY)
 > 6. Uso de Constants;
 > 7. Método: Quantidade máxima de linhas;
 > 8. Método: Quantidade máxima de parâmetros;
