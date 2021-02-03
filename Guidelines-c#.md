@@ -37,7 +37,8 @@ Conteúdo
 > 7. Método: Quantidade máxima de linhas;
 > 8. Método: Quantidade máxima de parâmetros;
 > 9. Princípio KISS (Keep it simple stupid)
-> 10. [Code Smells.](https://github.com/rodolforichter/Guidelines/wiki/CodeSmells)
+> 10. [Code Smells;](https://github.com/rodolforichter/Guidelines/wiki/CodeSmells)
+> 11. [Separation of Concerns.](https://github.com/rodolforichter/Guidelines/wiki/SeparationOfConcerns)
 
 4. Encapsulamento
 
