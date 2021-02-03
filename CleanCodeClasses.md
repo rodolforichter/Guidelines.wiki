@@ -28,16 +28,12 @@ Ordene os Construtores e Métodos sobrecarregados pela quantidade de parâmetros
 
 **Ctor**
 > public FeeRepository(){... }
-
 > public FeeRepository(object a){... }
-
 > public FeeRepository(object a, object b){... }
 
 **Métodos**
 > public int Sum(int a){... }
-
 > public int Sum(int a, int b){... }
-
 > public int Sum(int a, int b, int c){... }
 
 ***
