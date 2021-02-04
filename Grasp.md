@@ -57,8 +57,12 @@ Atribuir responsabilidades, de forma a minimizar o acoplamento. Esse padrão e o
 
 > * Um objeto altera dos dados locais de outro objeto.
 
-> 1. Alta Coesão (High Cohesion)
-> 1. Controlador (Controller)
+## Alta Coesão (High Cohesion)
+Uma classe, além de ter uma responsabilidade única deve ser focada na solução de um problema.
+
+## Controlador (Controller)
+Um controlador é uma classe responsável por orquestrar devidamente um processo, isso estabelece um padrão e ajuda a evitar outros problemas.
+
 > 1. Polimorfismo (Polymorphism)
 > 1. Fabricação/Invenção Pura (Pure Fabrication)
 > 1. Indireção (Indirection)
@@ -67,3 +71,4 @@ Atribuir responsabilidades, de forma a minimizar o acoplamento. Esse padrão e o
 
 # Fontes
 http://www.dsc.ufcg.edu.br/~jacques/cursos/apoo/html/proj1/proj5.htm
+https://pt.wikipedia.org/wiki/GRASP_(padr%C3%A3o_orientado_a_objetos)
