@@ -23,11 +23,39 @@ A classe que possui mais informações sobre determinado assunto é a que deve s
 ## Baixo Acoplamento (Low Coupling)
 Esse princípio prima por minimizar dependências e maximizar o reuso, pois quanto menos uma classe estiver acoplada maior é o seu reuso.
 
-### Problemas de Alto Acoplamento
+### Problemas de um Acoplamento alto;
 > * Mudanças na classe relacionada força mudanças locais à classe;
 > * Interfere negativamente no entendimento da classe;
 > * Dificuldade de reuso da classe, que depende da "presença" de outras classes.
 
+### Solução
+Atribuir responsabilidades, de forma a minimizar o acoplamento. Esse padrão e o SRP mutuamente se reforçam.
+
+> * Como o acoplamento se manifesta?
+> * X tem um atributo que referencia uma instância de Y;
+> * X tem um método que referencia uma instância de Y;
+> * Pode ser parâmetro, variável local, objeto retornado pelo método;
+> * X é uma subclasse direta ou indireta de Y;
+> * X implementa a interface Y;
+> * A herança é um tipo de acoplamento particularmente forte;
+
+## Tipos de Acomplamento
+### Acoplamento de dados
+
+> * Saída de um objeto é entrada de outro;
+> * Uso de parâmetros para passar itens entre métodos;
+
+### Acoplamento de Controle
+
+> * Passar flags de controle entre objetos de forma a delegar que outro objeto controle o fluxo;
+
+### Acoplamento de dados Globais
+
+> * Um dado Global que é passível de alteração por múltiplas classes.
+
+### Acoplamento de dados Internos
+
+> * Um objeto altera dos dados locais de outro objeto.
 
 > 1. Alta Coesão (High Cohesion)
 > 1. Controlador (Controller)
@@ -35,3 +63,7 @@ Esse princípio prima por minimizar dependências e maximizar o reuso, pois quan
 > 1. Fabricação/Invenção Pura (Pure Fabrication)
 > 1. Indireção (Indirection)
 > 1. Variações Protegidas (Protected Variations)
+
+
+# Fontes
+http://www.dsc.ufcg.edu.br/~jacques/cursos/apoo/html/proj1/proj5.htm
