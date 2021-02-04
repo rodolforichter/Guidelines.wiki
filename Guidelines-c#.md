@@ -1,6 +1,5 @@
-Guidelines c#
-Objetivo
-Recomendar boas práticas de programação, estimulando um código claro, limpo e conciso.
+# Objetivo
+Recomendar boas práticas de programação, estimulando um código claro, limpo e conciso. Esse não é um manual, tem apenas a intenção de estimular a pesquisa de novas possibilidades de tratamento de problemas.
 
 Consequentemente aumentando o nível de compreensão, acelerando a manutenção, e melhorando a qualidade do produto.
 
