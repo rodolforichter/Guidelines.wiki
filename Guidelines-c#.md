@@ -61,7 +61,7 @@ Conteúdo
 > * Indirection
 > * Protected Variants
 
-6. Web.API
+[6. Web.API](https://github.com/rodolforichter/Guidelines/wiki/WebApi)
 * > Atributos de Model Binder
 
 7. Version  Control
