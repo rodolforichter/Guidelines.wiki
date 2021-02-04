@@ -20,7 +20,15 @@ Esse pattern como consequência reforça a questão de visibilidade e encapsulam
 ## Especialista na Informação (Information Expert)
 A classe que possui mais informações sobre determinado assunto é a que deve ser usada para fornecer esses dados.  Se o sistema for pensando com uma abordagem DDD nem precisamos pensar sobre isso, tudo fica bastante óbvio.
 
-> 1. Baixo Acoplamento (Low Coupling)
+## Baixo Acoplamento (Low Coupling)
+Esse princípio prima por minimizar dependências e maximizar o reuso, pois quanto menos uma classe estiver acoplada maior é o seu reuso.
+
+### Problemas de Alto Acoplamento
+> * Mudanças na classe relacionada força mudanças locais à classe;
+> * Interfere negativamente no entendimento da classe;
+> * Dificuldade de reuso da classe, que depende da "presença" de outras classes.
+
+
 > 1. Alta Coesão (High Cohesion)
 > 1. Controlador (Controller)
 > 1. Polimorfismo (Polymorphism)
