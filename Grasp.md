@@ -63,12 +63,34 @@ Uma classe, além de ter uma responsabilidade única deve ser focada na soluçã
 ## Controlador (Controller)
 Um controlador é uma classe responsável por orquestrar devidamente um processo, isso estabelece um padrão e ajuda a evitar outros problemas.
 
-> 1. Polimorfismo (Polymorphism)
-> 1. Fabricação/Invenção Pura (Pure Fabrication)
-> 1. Indireção (Indirection)
-> 1. Variações Protegidas (Protected Variations)
+## Polimorfismo (Polymorphism)
+Quando alternativas ou comportamentos relacionados variam com o tipo (classe), atribua as responsabilidades aos tipos usando operações polimórficas.
+
+## Fabricação/Invenção Pura (Pure Fabrication)
+
+**Problema**
+Que objeto deve ter a responsabilidade quando você não quer violar "Alta Coesão" e "Baixo Acoplamento", mas as soluções oferecidas pelo "Especialista" não são apropriadas? Atribuir responsabilidade apenas para as classes do domínio conceitual pode levar a situações de maior acoplamento e menor
+coesão.
+
+Polêmico esse padrão.
+
+**Solução**
+Atribua um conjunto coeso de responsabilidades a uma classe artificial que não representa um conceito no domínio da aplicação, uma classe fictícia que possibilite alta coesão, baixo acoplamento e o reuso.
+
+## Indireção (Indirection)
+**Problema**:
+> * Onde colocar uma responsabilidade de modo a evitar o acoplamento direto entre duas ou mais classes?
+> * Como desacoplar objetos de modo a possibilitar o baixo acoplamento e manter alta a possibilidade de reuso?
+
+**Solução**:
+> * Atribua a responsabilidade a um objeto intermediário que faça a mediação entre componentes ou serviços de modo que eles não sejam diretamente acoplados
+> * O objeto intermediário cria uma camada de indireção entre os dois componentes que não mais dependem um do outro: ambos dependem da indireção.
+
+## Variações Protegidas (Protected Variants)
+
 
 
 # Fontes
 http://www.dsc.ufcg.edu.br/~jacques/cursos/apoo/html/proj1/proj5.htm
 https://pt.wikipedia.org/wiki/GRASP_(padr%C3%A3o_orientado_a_objetos)
+http://www.facom.ufu.br/~bacala/ESOF/05a-Padr%C3%B5es%20GRASP.pdf
