@@ -70,8 +70,8 @@ Conteúdo
 ## 8. Outras boas práticas de programação
 
 > * Utilização correta de Herança (Herança X Composição)
-> * Discards
-> * in
+> * [Discards](https://github.com/rodolforichter/Guidelines/wiki/DiscardsIn)
+> * [in](https://github.com/rodolforichter/Guidelines/wiki/DiscardsIn)
 
 9. Péssimas Práticas
   7.1. Exceptions para controlar fluxo
