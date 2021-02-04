@@ -88,7 +88,19 @@ Atribua um conjunto coeso de responsabilidades a uma classe artificial que não 
 
 ## Variações Protegidas (Protected Variants)
 
+**Problema**:
+Como projetar objetos, subsistemas e sistemas para que as variações ou instabilidades nesses elementos não tenha um impacto
+indesejável nos outros elementos?
 
+**Solução**:
+
+> * Identificar pontos de variação ou instabilidades potenciais;
+> * Atribuir responsabilidades para criar uma interface estável em volta desses pontos;
+> * Encapsulamento, interfaces, polimorfismo, indireção e padrões: máquinas virtuais e brokers são motivados por este princípio;
+> * Evite enviar mensagens a objetos muito distantes;
+
+
+***
 
 # Fontes
 http://www.dsc.ufcg.edu.br/~jacques/cursos/apoo/html/proj1/proj5.htm
