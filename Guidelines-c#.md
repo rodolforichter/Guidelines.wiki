@@ -61,9 +61,17 @@ Conteúdo
 > * Indirection
 > * Protected Variants
 
-6. Version  Control
+6. Web.API
+* > Atributos de Model Binder
 
-7. Péssimas Práticas
+7. Version  Control
+
+
+## 8. Outras boas práticas de programação
+
+> * Utilização correta de Herança (Herança X Composição)
+
+9. Péssimas Práticas
   7.1. Exceptions para controlar fluxo
 
 ## Informações adicionais
@@ -102,7 +110,6 @@ Harded Code
 Princípio DRY
 Princípio Kiss
 
-SOLID
 
 Uso de Constants
 
