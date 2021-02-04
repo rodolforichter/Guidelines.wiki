@@ -50,6 +50,16 @@ Conteúdo
 > * DIP.
 
 6. [GRASP](https://github.com/rodolforichter/Guidelines/wiki/Grasp)
+> * Creator
+> * Information
+> * Expert
+> * High Cohesion
+> * Low Coupling
+> * Controller
+> * Polymorphism
+> * Pure Fabrication
+> * Indirection
+> * Protected Variants
 
 6. Version  Control
 
