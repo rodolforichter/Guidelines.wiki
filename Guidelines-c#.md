@@ -83,8 +83,10 @@ Conteúdo
 > [Http Verbs](https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Methods)
 
 
+***
 
-Menor interface   
+
+# Abaixo em construção
 
 Organização da Solution (.sln)
 
@@ -93,7 +95,7 @@ Utilização Using (Dispose)
 Utilização Async/Await
 Utilização Using Alias 
 
-Discards
+
 
 
 
@@ -103,21 +105,9 @@ Empilhamento de Métodos
 Extension Methods
 Responsabilidades
 Fronteiras de Objetos
-
-
 EntityFramework
-
 Swagger
-
 Unit Tests
 Harded Code
-
-Princípio DRY
-Princípio Kiss
-
-
 Uso de Constants
-
 Quando possível use string.Empty; constants
-
-Procedures --> Ao Alterar, verificar em todos os locais chamados se todos serão antendidos, onde atendido significa nem mais e nem menos propriedades (Dados)
