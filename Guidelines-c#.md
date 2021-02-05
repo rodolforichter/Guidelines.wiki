@@ -33,9 +33,9 @@ Conteúdo
 > 4. [Utilização de comentários](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
 > 5. [Princípio DRY](https://github.com/rodolforichter/Guidelines/wiki/DRY)
 > 6. Uso de Constantes
-> 7. Método: Quantidade máxima de linhas
-> 8. Método: Quantidade máxima de parâmetros
-> 9. Método: SRP
+> 7. [Método: Quantidade máxima de linhas](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods)
+> 8. [Método: Quantidade máxima de parâmetros](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods)
+> 9. [Método: SRP](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods)
 > 10. [Princípio KISS (Keep it simple stupid)](https://github.com/rodolforichter/Guidelines/wiki/KISS)
 > 11. [Code Smells;](https://github.com/rodolforichter/Guidelines/wiki/CodeSmells)
 > 12. [Separation of Concerns.](https://github.com/rodolforichter/Guidelines/wiki/SeparationOfConcerns)
