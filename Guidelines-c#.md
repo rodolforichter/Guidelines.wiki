@@ -5,8 +5,8 @@ Consequentemente aumentando o nível de compreensão, acelerando a manutenção,
 
 Conteúdo
 1. Sobre o Idioma
-> 1. Idioma do Código (Idioma métodos, propriedades, classes, etc... /  Não tradução para Inglês da Linguagem Ubíqua)
-> 2. Resources (Mensagens para usuário)
+> 1. [Idioma do Código (Idioma métodos, propriedades, classes, etc... /  Não tradução para Inglês da Linguagem Ubíqua)](https://github.com/rodolforichter/Guidelines/wiki/Idioma)
+> 2. [Resources (Mensagens para usuário)](https://github.com/rodolforichter/Guidelines/wiki/Idioma)
 
 2. Nomenclatura de Objetos
 > 1. [Resumo (PascalCase, CamelCase, *Notação Húngara, *Screaming Caps, *Underscore e Hífen)](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaResumo)
