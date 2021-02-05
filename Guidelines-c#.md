@@ -40,6 +40,7 @@ Conteúdo
 > 11. [Code Smells;](https://github.com/rodolforichter/Guidelines/wiki/CodeSmells)
 > 12. [Separation of Concerns.](https://github.com/rodolforichter/Guidelines/wiki/SeparationOfConcerns)
 > 13. Encapsulamento
+> 14. Encapsulamento X Unit Tests
 
 
 ### 4. [SOLID](https://github.com/rodolforichter/Guidelines/wiki/SOLID)
@@ -85,6 +86,15 @@ Conteúdo
 ## Informações adicionais
 > [Http Verbs](https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Methods)
 
+### Outras Guidelines para sua curiosidade
+
+> https://www.c-sharpcorner.com/UploadFile/ankurmalik123/C-Sharp-coding-standards/
+
+> https://www.dofactory.com/reference/csharp-coding-standards/
+
+> https://blog.submain.com/coding-standards-c-developers-need/
+
+> https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
 
 ***
 
