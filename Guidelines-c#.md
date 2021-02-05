@@ -4,11 +4,11 @@ Recomendar boas práticas de programação, estimulando um código claro, limpo 
 Consequentemente aumentando o nível de compreensão, acelerando a manutenção, e melhorando a qualidade do produto.
 
 Conteúdo
-1. Sobre o Idioma
+### 1. Sobre o Idioma
 > 1. [Idioma do Código (Idioma métodos, propriedades, classes, etc... /  Não tradução para Inglês da Linguagem Ubíqua)](https://github.com/rodolforichter/Guidelines/wiki/Idioma)
 > 2. [Resources (Mensagens para usuário)](https://github.com/rodolforichter/Guidelines/wiki/Idioma)
 
-2. Nomenclatura de Objetos
+### 2. Nomenclatura de Objetos
 > 1. [Resumo (PascalCase, CamelCase, *Notação Húngara, *Screaming Caps, *Underscore e Hífen)](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaResumo)
 > 2. [Namespaces](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaNamespaces)
 > 3. [Interfaces](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaInterfaces)
@@ -25,7 +25,7 @@ Conteúdo
 > 11. Enumeradores
 > 12. Repositórios Git Azure
 
-3. Código Limpo
+### 3. Código Limpo
 
 > 1. [Ordenação de Elementos dentro de uma classe](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
 > 2. [Sobrecarregamento de métodos e construtores](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
@@ -39,18 +39,17 @@ Conteúdo
 > 10. [Princípio KISS (Keep it simple stupid)](https://github.com/rodolforichter/Guidelines/wiki/KISS)
 > 11. [Code Smells;](https://github.com/rodolforichter/Guidelines/wiki/CodeSmells)
 > 12. [Separation of Concerns.](https://github.com/rodolforichter/Guidelines/wiki/SeparationOfConcerns)
+> 13. Encapsulamento
 
-4. Encapsulamento
 
-
-4. [SOLID](https://github.com/rodolforichter/Guidelines/wiki/SOLID)
+### 4. [SOLID](https://github.com/rodolforichter/Guidelines/wiki/SOLID)
 > * SRP;
 > * OCP;
 > * LSP;
 > * ISP;
 > * DIP.
 
-6. [GRASP](https://github.com/rodolforichter/Guidelines/wiki/Grasp)
+### 5. [GRASP](https://github.com/rodolforichter/Guidelines/wiki/Grasp)
 > * Creator
 > * Information
 > * Expert
@@ -62,13 +61,13 @@ Conteúdo
 > * Indirection
 > * Protected Variants
 
-[6. Web.API](https://github.com/rodolforichter/Guidelines/wiki/WebApi)
+### 6. [Web.API](https://github.com/rodolforichter/Guidelines/wiki/WebApi)
 * > Atributos de Model Binder
 
-7. Version  Control
+### 7. Version  Control
 
 
-## 8. Outras boas práticas de programação
+### 8. Outras boas práticas de programação
 
 > * Utilização correta de Herança (Herança X Composição)
 > * [Discards](https://github.com/rodolforichter/Guidelines/wiki/DiscardsIn)
@@ -76,8 +75,12 @@ Conteúdo
 > * [Variáveis static](https://github.com/rodolforichter/Guidelines/wiki/StaticVariablesAndFinalizers)
 > * [Finalizers](https://github.com/rodolforichter/Guidelines/wiki/StaticVariablesAndFinalizers)
 
-9. Péssimas Práticas
-  7.1. Exceptions para controlar fluxo
+### 9. Boas práticas para segurança
+
+### 10. Boas práticas de Performance
+
+### 11. Péssimas Práticas
+> * Exceptions para controlar fluxo do programa
 
 ## Informações adicionais
 > [Http Verbs](https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Methods)
@@ -94,10 +97,6 @@ Inclusão Nuget Packages
 Utilização Using (Dispose)
 Utilização Async/Await
 Utilização Using Alias 
-
-
-
-
 
 Refatoração
 CheckList de Entrega
