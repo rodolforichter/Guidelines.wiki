@@ -79,7 +79,7 @@ Conteúdo
 
 ### 10. Boas práticas de Performance
 
-### 11.[YAGNI](https://github.com/rodolforichter/Guidelines/wiki/YAGNI)
+### 11. [YAGNI](https://github.com/rodolforichter/Guidelines/wiki/YAGNI)
 
 ### 12. Péssimas Práticas
 > * Exceptions para controlar fluxo do programa
