@@ -65,8 +65,7 @@ Conteúdo
 ### 6. [Web.API](https://github.com/rodolforichter/Guidelines/wiki/WebApi)
 * > Atributos de Model Binder
 
-### 7. [Version  Control](https://github.com/rodolforichter/Guidelines/wiki/VersionControl)
-
+### 7. [Version Control](https://github.com/rodolforichter/Guidelines/wiki/VersionControl)
 
 ### 8. Outras boas práticas de programação
 
@@ -80,7 +79,9 @@ Conteúdo
 
 ### 10. Boas práticas de Performance
 
-### 11. Péssimas Práticas
+### 11.YAGNI
+
+### 12. Péssimas Práticas
 > * Exceptions para controlar fluxo do programa
 
 ## Informações adicionais
