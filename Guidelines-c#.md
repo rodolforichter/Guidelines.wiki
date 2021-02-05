@@ -73,6 +73,7 @@ Conteúdo
 > * Utilização correta de Herança (Herança X Composição)
 > * [Discards](https://github.com/rodolforichter/Guidelines/wiki/DiscardsIn)
 > * [in](https://github.com/rodolforichter/Guidelines/wiki/DiscardsIn)
+> * Variáveis static
 
 9. Péssimas Práticas
   7.1. Exceptions para controlar fluxo
