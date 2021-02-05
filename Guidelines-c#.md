@@ -65,7 +65,7 @@ Conteúdo
 ### 6. [Web.API](https://github.com/rodolforichter/Guidelines/wiki/WebApi)
 * > Atributos de Model Binder
 
-### 7. Version  Control
+### 7. [Version  Control](https://github.com/rodolforichter/Guidelines/wiki/VersionControl)
 
 
 ### 8. Outras boas práticas de programação
