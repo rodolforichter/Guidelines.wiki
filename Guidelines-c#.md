@@ -102,6 +102,8 @@ Conteúdo
 ### 17. Fronteiras de Objetos
 > 17.1. ONION
 
+### 18. Utilização HttpClient X HttpFactory
+
 ### Outras Guidelines para sua curiosidade
 
 > https://www.c-sharpcorner.com/UploadFile/ankurmalik123/C-Sharp-coding-standards/
