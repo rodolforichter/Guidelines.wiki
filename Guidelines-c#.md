@@ -13,7 +13,7 @@ Conteúdo
 > 2. [Namespaces](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaNamespaces);
 > 3. [Interfaces](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaInterfaces);
 > 4. Classes
-> > * [Abstract Classes](https://github.com/rodolforichter/Guidelines/wiki/AbstractClasses);
+> > * [Abstract Classes](https://github.com/rodolforichter/Guidelines/wiki/Abstract Classes);
 > > * [Tipos de classes por categoria](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaDeTiposDeClasses);
 > > * [Instâncias de Classes](https://github.com/rodolforichter/Guidelines/wiki/InstanceClassName);
 > 5. Structs;
