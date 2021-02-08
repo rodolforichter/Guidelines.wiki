@@ -32,7 +32,7 @@ Conteúdo
 > 3. [Utilização de Regions (#region)](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses);
 > 4. [Utilização de comentários](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses);
 > 5. [Princípio DRY](https://github.com/rodolforichter/Guidelines/wiki/DRY);
-> 6. Uso de Constantes;
+> 6. [Uso de Constantes;](https://github.com/rodolforichter/Guidelines/wiki/UsoConstants);
 > 7. [Método: Quantidade máxima de linhas](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods);
 > 8. [Método: Quantidade máxima de parâmetros](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods);
 > 9. [Método: SRP](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods);
