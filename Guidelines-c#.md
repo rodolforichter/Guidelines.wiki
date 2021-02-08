@@ -81,7 +81,7 @@ Conteúdo
 
 ### 11. [YAGNI](https://github.com/rodolforichter/Guidelines/wiki/YAGNI)
 
-### 12. Péssimas Práticas
+### 12. Práticas consideradas ruins
 > * Exceptions para controlar fluxo do programa
 
 ## Informações adicionais
