@@ -92,6 +92,7 @@ Conteúdo
 
 ### 14. Inclusão e atualização de novos Nuget Packages
 
+### 15. [Utilização Async/Await](https://github.com/rodolforichter/Guidelines/wiki/AsyncAwait)
 
 ### Outras Guidelines para sua curiosidade
 
