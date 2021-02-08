@@ -64,6 +64,8 @@ Conteúdo
 
 ### 6. [Web.API](https://github.com/rodolforichter/Guidelines/wiki/WebApi)
 * > Atributos de Model Binder
+* > Security
+* > [Http Verbs](https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Methods)
 
 ### 7. [Version Control](https://github.com/rodolforichter/Guidelines/wiki/VersionControl)
 
@@ -83,9 +85,6 @@ Conteúdo
 
 ### 12. Práticas consideradas ruins
 > * Exceptions para controlar fluxo do programa
-
-## Informações adicionais
-> [Http Verbs](https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Methods)
 
 ### Outras Guidelines para sua curiosidade
 
