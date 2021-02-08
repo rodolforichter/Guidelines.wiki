@@ -14,7 +14,7 @@ Conteúdo
 > 3. [Interfaces](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaInterfaces);
 > 4. Classes
 > > * [Abstract Classes](https://github.com/rodolforichter/Guidelines/wiki/AbstractClasses);
-> > * [Tipos de classes especiais](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaDeTiposDeClasses);
+> > * [Tipos de classes por categoria](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaDeTiposDeClasses);
 > > * [Instâncias de Classes](https://github.com/rodolforichter/Guidelines/wiki/InstanceClassName);
 > 5. Structs;
 > 6. [Métodos](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaMetodo);
