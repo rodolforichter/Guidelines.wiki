@@ -90,6 +90,8 @@ Conteúdo
 
 ### 13. [Checklist de Commit](https://github.com/rodolforichter/Guidelines/wiki/CheckList)
 
+### 14. Inclusão e atualização de novos Nuget Packages
+
 
 ### Outras Guidelines para sua curiosidade
 
@@ -106,22 +108,7 @@ Conteúdo
 
 # Abaixo em construção
 
-Organização da Solution (.sln)
 
-Inclusão Nuget Packages
-Utilização Using (Dispose)
-Utilização Async/Await
-Utilização Using Alias 
 
-Refatoração
-CheckList de Entrega
-Empilhamento de Métodos
-Extension Methods
-Responsabilidades
+
 Fronteiras de Objetos
-EntityFramework
-Swagger
-Unit Tests
-Harded Code
-Uso de Constants
-Quando possível use string.Empty; constants
