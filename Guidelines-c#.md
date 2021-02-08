@@ -87,6 +87,9 @@ Conteúdo
 ### 12. Práticas consideradas ruins
 > * Exceptions para controlar fluxo do programa
 
+### 13. [Checklist de Commit](https://github.com/rodolforichter/Guidelines/wiki/CheckList)
+
+
 ### Outras Guidelines para sua curiosidade
 
 > https://www.c-sharpcorner.com/UploadFile/ankurmalik123/C-Sharp-coding-standards/
