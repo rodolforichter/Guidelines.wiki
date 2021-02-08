@@ -38,10 +38,10 @@ Conteúdo
 > 9. [Método: SRP](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods);
 > 10. [Princípio KISS (Keep it simple stupid)](https://github.com/rodolforichter/Guidelines/wiki/KISS);
 > 11. [Code Smells;](https://github.com/rodolforichter/Guidelines/wiki/CodeSmells);
-> 12. [Separation of Concerns.](https://github.com/rodolforichter/Guidelines/wiki/SeparationOfConcerns);
+> 12. [Separation of Concerns;](https://github.com/rodolforichter/Guidelines/wiki/SeparationOfConcerns);
 > 13. Encapsulamento;
 > 14. Encapsulamento X Unit Tests.
-> 15. Extension Methods;
+> 15. [Extension Methods;](https://github.com/rodolforichter/Guidelines/wiki/ExtensionMethods)
 
 
 ### 4. [SOLID](https://github.com/rodolforichter/Guidelines/wiki/SOLID)
