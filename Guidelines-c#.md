@@ -81,7 +81,7 @@ Conteúdo
 
 ### 9. Boas práticas para segurança
 
-### 10. Boas práticas de Performance
+### 10. Boas práticas de Performance/Alocação de Memória
 
 ### 11. [YAGNI](https://github.com/rodolforichter/Guidelines/wiki/YAGNI)
 
