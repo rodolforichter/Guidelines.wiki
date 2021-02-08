@@ -10,3 +10,7 @@ _Extension methods_ é um artefato de arquitetura muito interessante para desaco
 > * Já não existe algum método customizado na própria solution que atende à necessidade?
 >   * Pior do que repetir código é repetir a solução;
 > * Extension Methods necessitam dos mesmos cuidados que devemos ter com métodos comuns em relação a Clean Code.
+
+## Nomenclatura de Extension Methods
+
+Quando for nomear _Extension Methods_ se guie pelos nomes que são utilizados pelo próprio .NET Framework, Parse, Convert, To[type], etc...
