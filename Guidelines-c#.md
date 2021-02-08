@@ -99,6 +99,9 @@ Conteúdo
 
 ### 16. [Utilização Async/Await](https://github.com/rodolforichter/Guidelines/wiki/AsyncAwait)
 
+### 17. Fronteiras de Objetos
+> 17.1. ONION
+
 ### Outras Guidelines para sua curiosidade
 
 > https://www.c-sharpcorner.com/UploadFile/ankurmalik123/C-Sharp-coding-standards/
@@ -110,11 +113,3 @@ Conteúdo
 > https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
 
 ***
-
-
-# Abaixo em construção
-
-
-
-
-Fronteiras de Objetos
