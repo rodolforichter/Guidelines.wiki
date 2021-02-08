@@ -19,8 +19,8 @@ Conteúdo
 > 5. Structs;
 > 6. [Métodos](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaMetodo);
 > 7. Delegates;
-> 8. Variáveis de Classe (Membros de Classe);
-> 9. Variáveis Locais;
+> 8. [Variáveis de Classe (Membros de Classe);](https://github.com/rodolforichter/Guidelines/wiki/Variaveis);
+> 9. [Variáveis Locais;](https://github.com/rodolforichter/Guidelines/wiki/Variaveis);
 > 10. Atributos;
 > 11. [Enumeradores;](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaEnum);
 > 12. Repositórios Git Azure.
