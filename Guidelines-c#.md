@@ -9,38 +9,38 @@ Conteúdo
 > 2. [Resources (Mensagens para usuário)](https://github.com/rodolforichter/Guidelines/wiki/Idioma)
 
 ### 2. Nomenclatura de Objetos
-> 1. [Resumo (PascalCase, CamelCase, *Notação Húngara, *Screaming Caps, *Underscore e Hífen)](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaResumo)
-> 2. [Namespaces](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaNamespaces)
-> 3. [Interfaces](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaInterfaces)
+> 1. [Resumo (PascalCase, CamelCase, *Notação Húngara, *Screaming Caps, *Underscore e Hífen)](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaResumo);
+> 2. [Namespaces](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaNamespaces);
+> 3. [Interfaces](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaInterfaces);
 > 4. Classes
-> > * [Abstract Classes](https://github.com/rodolforichter/Guidelines/wiki/AbstractClasses)
-> > * [Tipos de classes especiais](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaDeTiposDeClasses)
-> > * [Instâncias de Classes](https://github.com/rodolforichter/Guidelines/wiki/InstanceClassName)
+> > * [Abstract Classes](https://github.com/rodolforichter/Guidelines/wiki/AbstractClasses);
+> > * [Tipos de classes especiais](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaDeTiposDeClasses);
+> > * [Instâncias de Classes](https://github.com/rodolforichter/Guidelines/wiki/InstanceClassName);
 > 5. Structs;
-> 6. [Métodos](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaMetodo)
+> 6. [Métodos](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaMetodo);
 > 7. Delegates;
 > 8. Variáveis de Classe (Membros de Classe);
 > 9. Variáveis Locais;
 > 10. Atributos;
-> 11. Enumeradores
-> 12. Repositórios Git Azure
+> 11. Enumeradores;
+> 12. Repositórios Git Azure.
 
 ### 3. Código Limpo
 
-> 1. [Ordenação de Elementos dentro de uma classe](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
-> 2. [Sobrecarregamento de métodos e construtores](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
-> 3. [Utilização de Regions (#region)](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
-> 4. [Utilização de comentários](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses)
-> 5. [Princípio DRY](https://github.com/rodolforichter/Guidelines/wiki/DRY)
-> 6. Uso de Constantes
-> 7. [Método: Quantidade máxima de linhas](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods)
-> 8. [Método: Quantidade máxima de parâmetros](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods)
-> 9. [Método: SRP](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods)
-> 10. [Princípio KISS (Keep it simple stupid)](https://github.com/rodolforichter/Guidelines/wiki/KISS)
-> 11. [Code Smells;](https://github.com/rodolforichter/Guidelines/wiki/CodeSmells)
-> 12. [Separation of Concerns.](https://github.com/rodolforichter/Guidelines/wiki/SeparationOfConcerns)
-> 13. Encapsulamento
-> 14. Encapsulamento X Unit Tests
+> 1. [Ordenação de Elementos dentro de uma classe](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses);
+> 2. [Sobrecarregamento de métodos e construtores](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses);
+> 3. [Utilização de Regions (#region)](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses);
+> 4. [Utilização de comentários](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeClasses);
+> 5. [Princípio DRY](https://github.com/rodolforichter/Guidelines/wiki/DRY);
+> 6. Uso de Constantes;
+> 7. [Método: Quantidade máxima de linhas](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods);
+> 8. [Método: Quantidade máxima de parâmetros](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods);
+> 9. [Método: SRP](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeMethods);
+> 10. [Princípio KISS (Keep it simple stupid)](https://github.com/rodolforichter/Guidelines/wiki/KISS);
+> 11. [Code Smells;](https://github.com/rodolforichter/Guidelines/wiki/CodeSmells);
+> 12. [Separation of Concerns.](https://github.com/rodolforichter/Guidelines/wiki/SeparationOfConcerns);
+> 13. Encapsulamento;
+> 14. Encapsulamento X Unit Tests.
 
 
 ### 4. [SOLID](https://github.com/rodolforichter/Guidelines/wiki/SOLID)
