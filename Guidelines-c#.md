@@ -22,7 +22,7 @@ Conteúdo
 > 8. Variáveis de Classe (Membros de Classe);
 > 9. Variáveis Locais;
 > 10. Atributos;
-> 11. Enumeradores;
+> 11. [Enumeradores;](https://github.com/rodolforichter/Guidelines/wiki/NomenclaturaEnum);
 > 12. Repositórios Git Azure.
 
 ### 3. Código Limpo
