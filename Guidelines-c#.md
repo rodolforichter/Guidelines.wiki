@@ -43,6 +43,7 @@ Conteúdo
 > 14. Encapsulamento X Unit Tests.
 > 15. [Extension Methods;](https://github.com/rodolforichter/Guidelines/wiki/ExtensionMethods)
 > 16. [Melhores práticas para enumeradores.](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeEnumeration)
+> 17. [Harded Code](https://github.com/rodolforichter/Guidelines/wiki/HardedCode)
 
 ### 4. [SOLID](https://github.com/rodolforichter/Guidelines/wiki/SOLID)
 > * SRP;
