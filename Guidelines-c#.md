@@ -39,8 +39,8 @@ Conteúdo
 > 10. [Princípio KISS (Keep it simple stupid)](https://github.com/rodolforichter/Guidelines/wiki/KISS);
 > 11. [Code Smells;](https://github.com/rodolforichter/Guidelines/wiki/CodeSmells);
 > 12. [Separation of Concerns;](https://github.com/rodolforichter/Guidelines/wiki/SeparationOfConcerns);
-> 13. Encapsulamento;
-> 14. Encapsulamento X Unit Tests.
+> 13. [Encapsulamento;](https://github.com/rodolforichter/Guidelines/wiki/Encapsulamento)
+> 14. [Encapsulamento X Unit Tests;](https://github.com/rodolforichter/Guidelines/wiki/Encapsulamento)
 > 15. [Extension Methods;](https://github.com/rodolforichter/Guidelines/wiki/ExtensionMethods)
 > 16. [Melhores práticas para enumeradores.](https://github.com/rodolforichter/Guidelines/wiki/CleanCodeEnumeration)
 > 17. [Harded Code](https://github.com/rodolforichter/Guidelines/wiki/HardedCode)
