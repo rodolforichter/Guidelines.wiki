@@ -41,6 +41,7 @@ Conteúdo
 > 12. [Separation of Concerns.](https://github.com/rodolforichter/Guidelines/wiki/SeparationOfConcerns);
 > 13. Encapsulamento;
 > 14. Encapsulamento X Unit Tests.
+> 15. Extension Methods;
 
 
 ### 4. [SOLID](https://github.com/rodolforichter/Guidelines/wiki/SOLID)
