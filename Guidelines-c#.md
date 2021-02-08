@@ -83,16 +83,21 @@ Conteúdo
 
 ### 10. Boas práticas de Performance/Alocação de Memória
 
-### 11. [YAGNI](https://github.com/rodolforichter/Guidelines/wiki/YAGNI)
+### 11. [Boas práticas de validação de objetos](https://github.com/rodolforichter/Guidelines/wiki/ValidacaoObjetos)
+> * 11.1. Validação Atômica
+> * 11.2. Validação Rasa;
+> * 11.3. Validação Profunda.
 
-### 12. Práticas consideradas ruins
+### 12. [YAGNI](https://github.com/rodolforichter/Guidelines/wiki/YAGNI)
+
+### 13. Práticas consideradas ruins
 > * Exceptions para controlar fluxo do programa
 
-### 13. [Checklist de Commit](https://github.com/rodolforichter/Guidelines/wiki/CheckList)
+### 14. [Checklist de Commit](https://github.com/rodolforichter/Guidelines/wiki/CheckList)
 
-### 14. Inclusão e atualização de novos Nuget Packages
+### 15. Inclusão e atualização de novos Nuget Packages
 
-### 15. [Utilização Async/Await](https://github.com/rodolforichter/Guidelines/wiki/AsyncAwait)
+### 16. [Utilização Async/Await](https://github.com/rodolforichter/Guidelines/wiki/AsyncAwait)
 
 ### Outras Guidelines para sua curiosidade
 
