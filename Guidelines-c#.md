@@ -73,7 +73,7 @@ Conteúdo
 
 ### 8. Outras boas práticas de programação
 
-> * Utilização correta de Herança (Herança X Composição)
+> * [Utilização correta de Herança (Herança X Composição);](https://github.com/rodolforichter/Guidelines/wiki/HerancaComposicao)
 > * [Discards](https://github.com/rodolforichter/Guidelines/wiki/DiscardsIn)
 > * [in](https://github.com/rodolforichter/Guidelines/wiki/DiscardsIn)
 > * [Variáveis static](https://github.com/rodolforichter/Guidelines/wiki/StaticVariablesAndFinalizers)
